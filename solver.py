@@ -13,13 +13,3 @@ def solve_quadratic_equation(a, b, c):
         return f"Один корень: x = {x}"
     else:
         return "Действительных корней нет (дискриминант отрицательный)"
-
-# Пример ввода коэффициентов
-a = float(input("Введите a: "))
-b = float(input("Введите b: "))
-c = float(input("Введите c: "))
-
-if a == 0:
-    print("Коэффициент 'a' не может быть равен нулю, это линейное уравнение.")
-else:
-    print(solve_quadratic_equation(a, b, c))
